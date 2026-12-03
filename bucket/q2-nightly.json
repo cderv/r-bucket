@@ -1,10 +1,10 @@
 {
-    "version": "0.48.0-nightly.20261128",
+    "version": "2.0.50-nightly.20261202",
     "description": "Nightly build of q2, the Rust implementation of the next version of Quarto.",
     "homepage": "https://github.com/quarto-dev/q2",
     "license": "MIT",
-    "url": "https://github.com/quarto-dev/q2/releases/download/nightly/q2-0.48.0-nightly.20261128-windows_amd64.zip",
-    "hash": "c1bd5486ac6ad3f9b80cb1a58837717eed71b2cd862ad8feb80bf12625c95239",
+    "url": "https://github.com/quarto-dev/q2/releases/download/nightly/q2-2.0.50-nightly.20261202-windows_amd64.zip",
+    "hash": "757e7c8b11dd4d4c4fcc2af9d598b7362d030e221644e388afa53a59f31410ee",
     "bin": "q2.exe",
     "checkver": {
         "url": "https://api.github.com/repos/quarto-dev/q2/releases/tags/nightly",
