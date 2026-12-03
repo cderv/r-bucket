@@ -1,10 +1,10 @@
 {
-    "version": "2026.12.0-249",
+    "version": "2026.12.0-263",
     "description": "Daily version of Positron, a next-generation data science IDE.",
     "homepage": "https://positron.posit.co",
     "license": "Elastic-2.0",
-    "url": "https://cdn.posit.co/positron/dailies/win/x86_64/Positron-2026.12.0-249-UserSetup-x64.exe",
-    "hash": "d0e5706104a2ba15c2b38b447bf3a08043806d5f129f59dd1b2067063eec5ad8",
+    "url": "https://cdn.posit.co/positron/dailies/win/x86_64/Positron-2026.12.0-263-UserSetup-x64.exe",
+    "hash": "9a2284bed361cfd883b4301e5f53fb186d0808cc74649d7a84c40c1947093ff3",
     "installer": {
         "args": [
             "/VERYSILENT",
