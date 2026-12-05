@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.0+289.pro1",
+    "version": "2026.12.0+292.pro2",
     "homepage": "https://posit.co/products/open-source/rstudio",
     "description": "An IDE for R, which includes a console, syntax-highlighting editor that supports direct code execution, as well as tools for plotting, history, debugging and workspace management.",
     "license": "https://rstudio.com/about/eula/",
     "architecture": {
         "64bit": {
-            "url": "https://s3.amazonaws.com/rstudio-ide-build/electron/windows/RStudio-pro-2026.12.0-289.pro1.zip",
-            "hash": "fd5b6d65802d9aeacae9d302d5453abc91074c58ebad9e3c8674f9af9de1c79d"
+            "url": "https://s3.amazonaws.com/rstudio-ide-build/electron/windows/RStudio-pro-2026.12.0-292.pro2.zip",
+            "hash": "54e327636616c09695f0930d0ed96f9bb2a37a0f00fe4f7d05014745a63e5590"
         }
     },
     "bin": [
