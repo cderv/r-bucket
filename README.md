@@ -217,6 +217,23 @@ The manifest installs rig's portable zip build (x64 and arm64), not the system i
 
 Using `rig`, you can then install and manage any R versions. See `rig help` for details.
 
+##### Nightly version
+
+`rig-nightly` follows the [nightly build](https://github.com/r-lib/rig/releases/tag/nightly) of `main`. These builds are unsigned and not meant for production use. Upstream replaces the previous nightly on each build, so only the latest one can be installed.
+
+`rig` and `rig-nightly` both make the `rig` binary available in PATH. Only one can be used at the same time. To switch between them:
+
+```powershell
+scoop install rig-nightly
+rig --version # e.g RIG -- The R Installation Manager 0.12.0-alpha.20261207.gdcdaa7c
+
+# Switching back to stable
+scoop reset rig
+
+# Switching again to nightly
+scoop reset rig-nightly
+```
+
 #### R release and old releases
 
 If you prefer installing R versions with scoop, you can can 
