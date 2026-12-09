@@ -46,7 +46,7 @@
     "notes": [
         "Nightly builds are unsigned and not meant for production use.",
         "Nightly builds replace the previous one on GitHub: only the latest nightly is installable.",
-        "This package and 'rig' both provide rig.exe. Use 'scoop reset rig' or 'scoop reset rig-nightly' to switch.",
+        "This package, 'rig' and 'rig-prerelease' all provide rig.exe. Use 'scoop reset rig', 'scoop reset rig-nightly' or 'scoop reset rig-prerelease' to switch.",
         "",
         "rig defaults to admin mode, which installs R system-wide under 'C:\\Program Files\\R' and needs UAC.",
         "To keep R in your user profile instead (no admin rights needed), run 'rig system user-mode'.",

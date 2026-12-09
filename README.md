@@ -234,6 +234,17 @@ scoop reset rig
 scoop reset rig-nightly
 ```
 
+##### Pre-release version
+
+`rig-prerelease` follows the latest alpha or beta of rig (currently [0.12.0-alpha](https://github.com/r-lib/rig/releases/tag/v0.12.0-alpha)), not the nightly. Some pre-releases ship only the installer build, so this manifest extracts it without running it: no admin rights are needed to install rig itself.
+
+`rig`, `rig-nightly` and `rig-prerelease` all make the `rig` binary available in PATH. Only one can be used at the same time. To switch:
+
+```powershell
+scoop install rig-prerelease
+scoop reset rig-nightly # or: scoop reset rig
+```
+
 #### R release and old releases
 
 If you prefer installing R versions with scoop, you can can 
