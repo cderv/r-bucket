@@ -1,6 +1,6 @@
 {
     "version": "0.12.0-alpha",
-    "description": "Pre-release (alpha, beta) of rig, the R installation manager: Install, remove, configure R versions.",
+    "description": "Latest non-nightly pre-release of rig, the R installation manager: Install, remove, configure R versions.",
     "homepage": "https://github.com/r-lib/rig",
     "license": "MIT",
     "architecture": {
