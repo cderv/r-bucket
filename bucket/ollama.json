@@ -1,12 +1,12 @@
 {
-    "version": "0.40.24",
+    "version": "0.40.25",
     "description": "Get up and running with Llama 2, Mistral, Gemma, and other large language models.",
     "homepage": "https://github.com/ollama/ollama",
     "license": "MIT",
-    "url": "https://github.com/ollama/ollama/releases/download/v0.40.24/OllamaSetup.exe",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.25/OllamaSetup.exe",
     "innosetup": true,
     "bin": "ollama.exe",
-    "hash": "6de987ad5e448e57c198ced2e08bdbae612c622689590c9211cdae5ce350e3bb",
+    "hash": "60604424688d1f4faf091db6fc83b7c995124f2f5880ef49385108cd8fad2489",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/ollama/ollama/releases/download/v$version/OllamaSetup.exe"
