@@ -4,7 +4,7 @@
     "version": "r91158",
     "license": "GPL-2.0-only",
     "url": "https://cloud.r-project.org/bin/windows/base/R-devel-win.exe",
-    "hash": "md5:5a7202027d70c220b5fde1462384265f",
+    "hash": "md5:b0e6cf1f7fcfdd6b409f0f753e706fbb",
     "innosetup": true,
     "architecture": {
         "64bit": {
